@@ -6,8 +6,6 @@ package-lock.json.bak
 private/
 job-state/
 applications/
-.env
-.env.local
 .env.*.local
 *.pem
 *.key
@@ -42,7 +40,7 @@ Thumbs.db
 
 # OS / IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 scratch/
+config.bat
